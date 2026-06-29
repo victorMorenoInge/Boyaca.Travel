@@ -1,0 +1,284 @@
+/* style.css - Premium EcoTurismo Aesthetics */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+  --eco-color-primary: #3d8847;
+  --eco-color-primary-hover: #2e6d37;
+  --eco-color-bg: #293828;
+  --eco-color-text: #ffffff;
+  --eco-color-text-muted: #d0d8d1;
+  --eco-color-accent: #6db174;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--eco-color-bg);
+  color: var(--eco-color-text);
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.eco-navbar {
+  background: transparent;
+  padding: 1.5rem 0;
+}
+.eco-navbar .navbar-brand {
+  color: #fff;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.eco-navbar .nav-link {
+  color: #fff;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  padding: 0.5rem 1rem;
+}
+.eco-navbar .nav-link:hover, .eco-navbar .nav-link.active {
+  color: var(--eco-color-accent);
+}
+
+.btn-eco-login {
+  border: 1px solid #fff;
+  border-radius: 50px;
+  padding: 0.5rem 1.5rem;
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  transition: all 0.3s;
+}
+.btn-eco-login:hover {
+  background: #fff;
+  color: var(--eco-color-bg);
+}
+
+.btn-eco-primary {
+  background-color: var(--eco-color-primary);
+  border: none;
+  border-radius: 50px;
+  padding: 0.5rem 1.5rem;
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+.btn-eco-primary:hover {
+  background-color: var(--eco-color-primary-hover);
+}
+
+/* Hero Section */
+.eco-hero {
+  padding: 6rem 0;
+  position: relative;
+  background: linear-gradient(135deg, #1b261b 0%, #293828 50%, #3e503b 100%);
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+}
+.eco-hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid rgba(255,255,255,0.3);
+  padding: 0.4rem 1rem;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 2rem;
+  color: var(--eco-color-text-muted);
+}
+.eco-hero__title {
+  font-family: 'Playfair Display', serif;
+  font-size: 4.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+}
+.eco-hero__title .highlight {
+  color: var(--eco-color-accent);
+}
+.eco-hero__description {
+  font-size: 1.1rem;
+  color: var(--eco-color-text-muted);
+  max-width: 600px;
+  margin-bottom: 3rem;
+  line-height: 1.6;
+}
+
+/* Search Bar */
+.eco-hero__search {
+  display: flex;
+  background: #fff;
+  border-radius: 50px;
+  padding: 0.4rem;
+  max-width: 500px;
+  align-items: center;
+}
+.eco-hero__search i {
+  margin-left: 1rem;
+  color: #666;
+}
+.eco-hero__search input {
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 0.8rem 1rem;
+  font-size: 0.95rem;
+  color: #333;
+}
+.eco-hero__search .btn-search {
+  background-color: var(--eco-color-primary);
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 0.8rem 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.eco-hero__search .btn-search:hover {
+  background-color: var(--eco-color-primary-hover);
+}
+
+/* Stats */
+.eco-hero__stats {
+  display: flex;
+  gap: 3rem;
+  margin-top: 4rem;
+}
+.eco-hero__stat-number {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--eco-color-accent);
+}
+.eco-hero__stat-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--eco-color-text-muted);
+}
+
+/* Generic Sections */
+.eco-section {
+  padding: 5rem 0;
+  background: var(--eco-color-bg);
+}
+.eco-section--alt {
+  background: #243123;
+}
+.eco-section__title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.eco-section__subtitle {
+  color: var(--eco-color-text-muted);
+  max-width: 600px;
+  margin: 0 auto 3rem;
+}
+.eco-section__eyebrow {
+  color: var(--eco-color-accent);
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+/* Cards */
+.eco-service-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 2rem;
+  transition: transform 0.3s, background 0.3s;
+}
+.eco-service-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.08);
+}
+.eco-service-card__icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.eco-service-card__title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+.eco-service-card__text {
+  color: var(--eco-color-text-muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Destination Cards */
+.eco-dest-card {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  height: 300px;
+}
+.eco-dest-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+.eco-dest-card:hover .eco-dest-card__img {
+  transform: scale(1.1);
+}
+.eco-dest-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+}
+.eco-dest-card__body {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  padding: 1.5rem;
+  width: 100%;
+}
+.eco-dest-card__badge {
+  background: var(--eco-color-primary);
+  color: #fff;
+  padding: 0.2rem 0.6rem;
+  border-radius: 50px;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  display: inline-block;
+}
+.eco-dest-card__title {
+  font-family: 'Playfair Display', serif;
+  color: #fff;
+  font-size: 1.25rem;
+  margin-bottom: 0.2rem;
+}
+.eco-dest-card__meta {
+  color: rgba(255,255,255,0.7);
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+/* Text Accent Colors */
+.text-eco-frailejón {
+  color: var(--eco-color-accent);
+}
+.text-eco-bosque {
+  color: var(--eco-color-text);
+}

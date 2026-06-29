@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubre la Ruta Libertadora y la biodiversidad endémica de Boyacá. Planifica tu ecoturismo histórico con itinerarios personalizados y mapa interactivo.">
+  <meta name="keywords" content="ecoturismo, boyacá, ruta libertadora, biodiversidad, turismo histórico, colombia">
+  <meta property="og:title" content="EcoTurismo Libertador — Boyacá, Colombia">
+  <meta property="og:description" content="Plataforma de ecoturismo histórico y sostenible en los municipios libertadores de Boyacá.">
+  <meta property="og:type" content="website">
+  <title>EcoTurismo Libertador — Boyacá, Colombia</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar navbar-expand-lg eco-navbar" id="eco-main-nav" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand" href="./index.html">
+        <span class="brand-icon">🌿</span>
+        <span>EcoBoyacá</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="./index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./pages/mapa.html">Mapa Eco-Histórico</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./pages/biodiversidad.html">Biodiversidad</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#testimonios">Testimonios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./pages/contacto.html">Contacto</a>
+          </li>
+        </ul>
+        <div class="d-flex align-items-center gap-2">
+          <a href="#" class="nav-link btn-eco-login" id="btn-nav-login">Iniciar Sesión</a>
+          <a href="#" class="btn-eco-primary px-3 py-2" id="btn-nav-register">Registrarse</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="eco-hero" id="inicio" aria-label="Imagen de bienvenida">
+    <div class="eco-hero__bg" role="img" aria-label="Paisaje de páramo boyacense"></div>
+    <div class="eco-hero__overlay"></div>
+    <div class="container">
+      <div class="row align-items-center eco-hero__content">
+        <div class="col-lg-7">
+          <div class="eco-hero__eyebrow eco-animate-fade-up">
+            <i class="bi bi-geo-alt-fill"></i>
+            Boyacá, Colombia · Ruta Libertadora
+          </div>
+          <h1 class="eco-hero__title eco-animate-fade-up eco-animate-delay-1">
+            Descubre la <span class="highlight">Grandeza</span><br>
+            Histórica y Natural
+          </h1>
+          <p class="eco-hero__description eco-animate-fade-up eco-animate-delay-2">
+            Explora los municipios libertadores de Boyacá: historia viva, páramos
+            eternos y biodiversidad endémica en una sola experiencia sostenible.
+          </p>
+
+          <!-- Barra de búsqueda -->
+          <form class="eco-hero__search eco-animate-fade-up eco-animate-delay-3" id="hero-search-form" role="search"
+            aria-label="Buscar destino">
+            <i class="bi bi-search text-muted"></i>
+            <input type="text" id="hero-search-input" placeholder="¿A dónde quieres ir? Ej: Villa de Leyva"
+              aria-label="Destino a buscar" autocomplete="off">
+            <button type="submit" class="btn-search" aria-label="Buscar destino">
+              Explorar
+            </button>
+          </form>
+
+          <!-- Estadísticas -->
+          <div class="eco-hero__stats eco-animate-fade-up eco-animate-delay-4">
+            <div class="eco-hero__stat">
+              <span class="eco-hero__stat-number">123</span>
+              <span class="eco-hero__stat-label">Sitios Históricos</span>
+            </div>
+            <div class="eco-hero__stat">
+              <span class="eco-hero__stat-number">600+</span>
+              <span class="eco-hero__stat-label">Especies de Aves</span>
+            </div>
+            <div class="eco-hero__stat">
+              <span class="eco-hero__stat-number">5</span>
+              <span class="eco-hero__stat-label">Rutas Libertadoras</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PARTNERS ===================== -->
+  <div class="eco-partners" aria-label="Aliados estratégicos">
+    <div class="container">
+      <div class="eco-partners__list">
+        <span class="eco-partners__item">
+          <span class="partner-icon">🏛️</span> ProColombia
+        </span>
+        <span class="eco-partners__item">
+          <span class="partner-icon">🌿</span> PNN Colombia
+        </span>
+        <span class="eco-partners__item">
+          <span class="partner-icon">🎓</span> UPTC Boyacá
+        </span>
+        <span class="eco-partners__item">
+          <span class="partner-icon">🏔️</span> PromoBoyacá
+        </span>
+        <span class="eco-partners__item">
+          <span class="partner-icon">🔬</span> MinCiencias
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== PROPUESTA DE VALOR ======================== -->
+  <section class="eco-section eco-section--alt" id="servicios" aria-labelledby="servicios-titulo">
+    <div class="container">
+      <div class="text-center mb-5 eco-reveal">
+        <span class="eco-section__eyebrow">Qué ofrecemos</span>
+        <h2 class="eco-section__title" id="servicios-titulo">
+          Tu Experiencia Boyacense Completa
+        </h2>
+        <p class="eco-section__subtitle">
+          Unimos historia, naturaleza y cultura en una plataforma diseñada para el viajero
+          que busca una experiencia auténtica y sostenible.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4 eco-reveal eco-animate-delay-1">
+          <div class="eco-service-card h-100">
+            <div class="eco-service-card__icon">🗺️</div>
+            <h3 class="eco-service-card__title">Mapa Eco-Histórico</h3>
+            <p class="eco-service-card__text">
+              Explora marcadores georreferenciados de sitios históricos, ecológicos y
+              gastronómicos con filtros interactivos y paneles de detalle.
+            </p>
+            <a href="./pages/mapa.html" class="d-inline-flex align-items-center gap-1 mt-3 text-eco-frailejón fw-bold">
+              Ver mapa <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-md-4 eco-reveal eco-animate-delay-2">
+          <div class="eco-service-card h-100">
+            <div class="eco-service-card__icon">🦋</div>
+            <h3 class="eco-service-card__title">Biodiversidad Endémica</h3>
+            <p class="eco-service-card__text">
+              Catálogo de flora y fauna exclusiva de Boyacá: frailejones, cóndores andinos,
+              osos de anteojos y más de 600 especies de aves documentadas.
+            </p>
+            <a href="./pages/biodiversidad.html" class="d-inline-flex align-items-center gap-1 mt-3 text-eco-frailejón fw-bold">
+              Explorar <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-md-4 eco-reveal eco-animate-delay-3">
+          <div class="eco-service-card h-100">
+            <div class="eco-service-card__icon">📋</div>
+            <h3 class="eco-service-card__title">Itinerarios Personalizados</h3>
+            <p class="eco-service-card__text">
+              Planifica tu viaje eligiendo sitios del mapa, definiendo fechas y
+              recibiendo recomendaciones basadas en tus intereses y tiempo disponible.
+            </p>
+            <a href="#" class="d-inline-flex align-items-center gap-1 mt-3 text-eco-frailejón fw-bold">
+              Planificar <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-md-4 eco-reveal eco-animate-delay-1">
+          <div class="eco-service-card h-100">
+            <div class="eco-service-card__icon">⭐</div>
+            <h3 class="eco-service-card__title">Reseñas Verificadas</h3>
+            <p class="eco-service-card__text">
+              Lee y comparte experiencias reales de viajeros. Sistema de moderación
+              que garantiza la autenticidad de cada testimonio.
+            </p>
+            <a href="#testimonios" class="d-inline-flex align-items-center gap-1 mt-3 text-eco-frailejón fw-bold">
+              Ver testimonios <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-md-4 eco-reveal eco-animate-delay-2">
+          <div class="eco-service-card h-100">
+            <div class="eco-service-card__icon">🌱</div>
+            <h3 class="eco-service-card__title">Turismo Sostenible</h3>
+            <p class="eco-service-card__text">
+              Cada visita contribuye al desarrollo económico local y la conservación
+              del patrimonio natural y cultural de los municipios boyacenses.
+            </p>
+            <a href="#" class="d-inline-flex align-items-center gap-1 mt-3 text-eco-frailejón fw-bold">
+              Más info <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-md-4 eco-reveal eco-animate-delay-3">
+          <div class="eco-service-card h-100">
+            <div class="eco-service-card__icon">📤</div>
+            <h3 class="eco-service-card__title">Exporta tu Viaje</h3>
+            <p class="eco-service-card__text">
+              Genera PDFs de tu itinerario con mapa incluido y comparte tu ruta
+              mediante un enlace único con amigos y familia.
+            </p>
+            <a href="#" class="d-inline-flex align-items-center gap-1 mt-3 text-eco-frailejón fw-bold">
+              Próximamente <i class="bi bi-clock"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== DESTINOS DESTACADOS ======================== -->
+  <section class="eco-section" id="destinos" aria-labelledby="destinos-titulo">
+    <div class="container">
+      <div class="text-center mb-5 eco-reveal">
+        <span class="eco-section__eyebrow">Explora Boyacá</span>
+        <h2 class="eco-section__title" id="destinos-titulo">Destinos Libertadores</h2>
+        <p class="eco-section__subtitle">
+          Cinco municipios que escribieron la historia de la independencia colombiana
+          y guardan tesoros naturales invaluables.
+        </p>
+      </div>
+
+      <div class="row g-4" id="destinos-grid">
+        <!-- Tunja -->
+        <div class="col-sm-6 col-lg-3 eco-reveal eco-animate-delay-1">
+          <article class="eco-dest-card" role="article" tabindex="0"
+            aria-label="Destino: Tunja, capital histórica de Boyacá">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/TUNJA_-_COLOMBIA.jpg/1280px-TUNJA_-_COLOMBIA.jpg"
+              alt="Vista de la ciudad de Tunja, capital histórica de Boyacá"
+              class="eco-dest-card__img" loading="lazy">
+            <div class="eco-dest-card__overlay"></div>
+            <div class="eco-dest-card__body">
+              <span class="eco-dest-card__badge">🏛️ Histórico</span>
+              <h3 class="eco-dest-card__title">Tunja</h3>
+              <p class="eco-dest-card__meta">
+                <i class="bi bi-geo-alt-fill"></i> Capital del Departamento
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Villa de Leyva -->
+        <div class="col-sm-6 col-lg-3 eco-reveal eco-animate-delay-2">
+          <article class="eco-dest-card" role="article" tabindex="0"
+            aria-label="Destino: Villa de Leyva, joya colonial">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Plaza_Mayor_Villa_de_Leyva.jpg/1280px-Plaza_Mayor_Villa_de_Leyva.jpg"
+              alt="Plaza Mayor de Villa de Leyva, arquitectura colonial bien conservada"
+              class="eco-dest-card__img" loading="lazy">
+            <div class="eco-dest-card__overlay"></div>
+            <div class="eco-dest-card__body">
+              <span class="eco-dest-card__badge">🏛️ Colonial</span>
+              <h3 class="eco-dest-card__title">Villa de Leyva</h3>
+              <p class="eco-dest-card__meta">
+                <i class="bi bi-geo-alt-fill"></i> Provincia de Ricaurte
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Paipa -->
+        <div class="col-sm-6 col-lg-3 eco-reveal eco-animate-delay-3">
+          <article class="eco-dest-card" role="article" tabindex="0"
+            aria-label="Destino: Paipa, aguas termales y naturaleza">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Lago_Sochagota_-_Paipa.jpg/1280px-Lago_Sochagota_-_Paipa.jpg"
+              alt="Lago Sochagota en Paipa, Boyacá"
+              class="eco-dest-card__img" loading="lazy">
+            <div class="eco-dest-card__overlay"></div>
+            <div class="eco-dest-card__body">
+              <span class="eco-dest-card__badge">🌊 Termal</span>
+              <h3 class="eco-dest-card__title">Paipa</h3>
+              <p class="eco-dest-card__meta">
+                <i class="bi bi-geo-alt-fill"></i> Provincia de Tundama
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Monguí -->
+        <div class="col-sm-6 col-lg-3 eco-reveal eco-animate-delay-4">
+          <article class="eco-dest-card" role="article" tabindex="0"
+            aria-label="Destino: Monguí, el más bello de Colombia">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Mongui_2016.jpg/1280px-Mongui_2016.jpg"
+              alt="Paisaje montañoso de Monguí, Boyacá"
+              class="eco-dest-card__img" loading="lazy">
+            <div class="eco-dest-card__overlay"></div>
+            <div class="eco-dest-card__body">
+              <span class="eco-dest-card__badge">🏔️ Páramo</span>
+              <h3 class="eco-dest-card__title">Monguí</h3>
+              <p class="eco-dest-card__meta">
+                <i class="bi bi-geo-alt-fill"></i> Provincia de Sugamuxi
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="text-center mt-5 eco-reveal">
+        <a href="./pages/mapa.html" class="btn btn-lg eco-btn-primary px-5">
+          <i class="bi bi-map-fill me-2"></i>Ver todos en el mapa
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== BIODIVERSIDAD PREVIEW ======================== -->
+  <section class="eco-section eco-section--alt" id="biodiversidad-preview" aria-labelledby="bio-titulo">
+    <div class="container">
+      <div class="text-center mb-5 eco-reveal">
+        <span class="eco-section__eyebrow">Fauna y Flora</span>
+        <h2 class="eco-section__title" id="bio-titulo">Biodiversidad Endémica de Boyacá</h2>
+        <p class="eco-section__subtitle">
+          Boyacá alberga más de 600 especies de aves y ecosistemas únicos como el páramo de Ocetá,
+          hogar de frailejones milenarios y especies en peligro de extinción.
+        </p>
+      </div>
+
+      <div class="row g-4 align-items-start">
+        <!-- Carrusel Flora -->
+        <div class="col-md-6 eco-reveal eco-animate-delay-1">
+          <div class="eco-carousel-tab">
+            <span>🌺</span> Flora Endémica
+          </div>
+          <div class="eco-carousel-wrapper">
+            <div id="floraCarousel" class="carousel slide" data-bs-ride="carousel" aria-label="Galería de flora endémica">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img src="assets/flora1.jpg" class="d-block w-100"
+                    alt="Frailejón, planta icónica de los páramos boyacenses" loading="lazy">
+                  <div class="carousel-caption">
+                    <h5>Frailejón</h5>
+                    <p><em>Espeletia grandiflora</em> — Páramos de Boyacá</p>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <img src="assets/flora2.jpg" class="d-block w-100"
+                    alt="Orquídea de los bosques nublados de Boyacá" loading="lazy">
+                  <div class="carousel-caption">
+                    <h5>Orquídea Andina</h5>
+                    <p><em>Cattleya trianae</em> — Flor Nacional de Colombia</p>
+                  </div>
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#floraCarousel" data-bs-slide="prev"
+                aria-label="Flora anterior">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#floraCarousel" data-bs-slide="next"
+                aria-label="Flora siguiente">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carrusel Fauna -->
+        <div class="col-md-6 eco-reveal eco-animate-delay-2">
+          <div class="eco-carousel-tab">
+            <span>🦅</span> Fauna Endémica
+          </div>
+          <div class="eco-carousel-wrapper">
+            <div id="faunaCarousel" class="carousel slide" data-bs-ride="carousel" aria-label="Galería de fauna endémica">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img src="assets/fauna1.jpg" class="d-block w-100"
+                    alt="Oso de anteojos en los bosques andinos de Boyacá" loading="lazy">
+                  <div class="carousel-caption">
+                    <h5>Oso de Anteojos</h5>
+                    <p><em>Tremarctos ornatus</em> — Especie amenazada</p>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <img src="assets/fauna2.jpg" class="d-block w-100"
+                    alt="Cóndor andino sobrevolando las alturas de Boyacá" loading="lazy">
+                  <div class="carousel-caption">
+                    <h5>Cóndor Andino</h5>
+                    <p><em>Vultur gryphus</em> — Ave voladora más grande del mundo</p>
+                  </div>
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#faunaCarousel" data-bs-slide="prev"
+                aria-label="Fauna anterior">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#faunaCarousel" data-bs-slide="next"
+                aria-label="Fauna siguiente">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Datos curiosos -->
+      <div class="row mt-5 g-3">
+        <div class="col-12 eco-reveal">
+          <h3 class="fw-bold text-eco-bosque mb-3">
+            <i class="bi bi-lightbulb-fill me-2" style="color: var(--eco-color-dorado);"></i>
+            Datos Curiosos
+          </h3>
+        </div>
+        <div class="col-md-6 col-lg-3 eco-reveal eco-animate-delay-1">
+          <div class="eco-fact-card d-flex gap-3 align-items-start p-3 rounded-3"
+            style="background: var(--eco-color-blanco); border-left: 4px solid var(--eco-color-frailejón); box-shadow: var(--eco-shadow-sm);">
+            <span style="font-size: 2rem;">🐦</span>
+            <p class="mb-0 small" style="color: var(--eco-color-gris-os);">
+              <strong>600+ especies</strong> de aves hacen de Boyacá un paraíso para el avistamiento.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 eco-reveal eco-animate-delay-2">
+          <div class="eco-fact-card d-flex gap-3 align-items-start p-3 rounded-3"
+            style="background: var(--eco-color-blanco); border-left: 4px solid var(--eco-color-tierra); box-shadow: var(--eco-shadow-sm);">
+            <span style="font-size: 2rem;">🌿</span>
+            <p class="mb-0 small" style="color: var(--eco-color-gris-os);">
+              El Páramo de Ocetá es considerado el <strong>más hermoso del mundo</strong> por sus frailejones.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 eco-reveal eco-animate-delay-3">
+          <div class="eco-fact-card d-flex gap-3 align-items-start p-3 rounded-3"
+            style="background: var(--eco-color-blanco); border-left: 4px solid var(--eco-color-bosque); box-shadow: var(--eco-shadow-sm);">
+            <span style="font-size: 2rem;">🌸</span>
+            <p class="mb-0 small" style="color: var(--eco-color-gris-os);">
+              Los bosques nublados albergan especies <strong>endémicas de orquídeas y bromelias</strong>.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 eco-reveal eco-animate-delay-4">
+          <div class="eco-fact-card d-flex gap-3 align-items-start p-3 rounded-3"
+            style="background: var(--eco-color-blanco); border-left: 4px solid var(--eco-color-alerta); box-shadow: var(--eco-shadow-sm);">
+            <span style="font-size: 2rem;">🐻</span>
+            <p class="mb-0 small" style="color: var(--eco-color-gris-os);">
+              El Oso de Anteojos, especie <strong>vulnerable</strong>, habita las zonas montañosas del departamento.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5 eco-reveal">
+        <a href="./pages/biodiversidad.html" class="btn btn-lg eco-btn-primary px-5">
+          <i class="bi bi-flower1 me-2"></i>Explorar Biodiversidad
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CÓMO FUNCIONA ======================== -->
+  <section class="eco-section" id="como-funciona" aria-labelledby="howto-titulo">
+    <div class="container">
+      <div class="text-center mb-5 eco-reveal">
+        <span class="eco-section__eyebrow">Sencillo y Rápido</span>
+        <h2 class="eco-section__title" id="howto-titulo">Planifica tu Aventura en 3 Pasos</h2>
+        <p class="eco-section__subtitle">
+          Desde descubrir el destino hasta estar listo para partir. Te acompañamos en cada etapa.
+        </p>
+      </div>
+
+      <div class="row g-4 eco-steps" id="steps-row">
+        <div class="col-md-4 eco-reveal eco-animate-delay-1">
+          <div class="eco-step-card">
+            <div class="eco-step-card__number">1</div>
+            <div class="eco-step-card__icon">🗺️</div>
+            <h3 class="eco-step-card__title">Elige tu Destino</h3>
+            <p class="eco-step-card__text">
+              Explora el mapa interactivo, filtra por tipo de experiencia y descubre
+              los municipios históricos y ecológicos de Boyacá.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4 eco-reveal eco-animate-delay-2">
+          <div class="eco-step-card">
+            <div class="eco-step-card__number">2</div>
+            <div class="eco-step-card__icon">📅</div>
+            <h3 class="eco-step-card__title">Arma tu Itinerario</h3>
+            <p class="eco-step-card__text">
+              Selecciona los sitios que quieres visitar, define tus fechas y
+              recibe una ruta optimizada con tiempos y distancias.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4 eco-reveal eco-animate-delay-3">
+          <div class="eco-step-card">
+            <div class="eco-step-card__number">3</div>
+            <div class="eco-step-card__icon">🚀</div>
+            <h3 class="eco-step-card__title">¡Explora Boyacá!</h3>
+            <p class="eco-step-card__text">
+              Descarga tu itinerario en PDF, compártelo y vive una experiencia
+              histórica y natural única en Colombia.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== TESTIMONIOS ======================== -->
+  <section class="eco-testimonials" id="testimonios" aria-labelledby="testimonios-titulo">
+    <div class="container">
+      <div class="text-center mb-5 eco-reveal">
+        <span class="eco-section__eyebrow">Voces de Viajeros</span>
+        <h2 class="eco-section__title" id="testimonios-titulo"
+          style="color: var(--eco-color-blanco);">¿Qué Dicen Nuestros Visitantes?</h2>
+        <p class="eco-section__subtitle">
+          Experiencias reales de personas que ya recorrieron la Ruta Libertadora.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4 eco-reveal eco-animate-delay-1">
+          <div class="eco-testimonial-card">
+            <div class="eco-stars">★★★★★</div>
+            <p class="eco-testimonial-card__quote">
+              Villa de Leyva superó todas mis expectativas. La plaza colonial y el paisaje del
+              desierto de la Candelaria son absolutamente únicos en Colombia.
+            </p>
+            <div class="eco-testimonial-card__author">
+              <div style="width:52px;height:52px;border-radius:50%;background:var(--eco-color-bosque-lt);display:flex;align-items:center;justify-content:center;font-size:1.4rem;border:2px solid var(--eco-color-frailejón);">👩</div>
+              <div>
+                <div class="eco-testimonial-card__name">María García</div>
+                <div class="eco-testimonial-card__origin">Bogotá, Colombia</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 eco-reveal eco-animate-delay-2">
+          <div class="eco-testimonial-card">
+            <div class="eco-stars">★★★★★</div>
+            <p class="eco-testimonial-card__quote">
+              El avistamiento de cóndores en las alturas de Monguí fue la experiencia más
+              impactante de mi vida. El mapa de la plataforma nos guió perfectamente.
+            </p>
+            <div class="eco-testimonial-card__author">
+              <div style="width:52px;height:52px;border-radius:50%;background:var(--eco-color-tierra-lt);display:flex;align-items:center;justify-content:center;font-size:1.4rem;border:2px solid var(--eco-color-frailejón);">👨</div>
+              <div>
+                <div class="eco-testimonial-card__name">Carlos Rodríguez</div>
+                <div class="eco-testimonial-card__origin">Medellín, Colombia</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 eco-reveal eco-animate-delay-3">
+          <div class="eco-testimonial-card">
+            <div class="eco-stars">★★★★☆</div>
+            <p class="eco-testimonial-card__quote">
+              Las aguas termales de Paipa son un regalo de la naturaleza. La plataforma
+              me ayudó a planificar los 5 días en Boyacá sin complicaciones.
+            </p>
+            <div class="eco-testimonial-card__author">
+              <div style="width:52px;height:52px;border-radius:50%;background:var(--eco-color-dorado);display:flex;align-items:center;justify-content:center;font-size:1.4rem;border:2px solid var(--eco-color-frailejón);">👩</div>
+              <div>
+                <div class="eco-testimonial-card__name">Ana Martínez</div>
+                <div class="eco-testimonial-card__origin">Cali, Colombia</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5 eco-reveal">
+        <a href="./pages/contacto.html" class="btn btn-outline-light btn-lg px-5">
+          <i class="bi bi-envelope-fill me-2"></i>Comparte tu experiencia
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== NEWSLETTER ======================== -->
+  <section class="eco-newsletter" id="newsletter" aria-labelledby="newsletter-titulo">
+    <div class="container">
+      <div class="eco-newsletter__box eco-reveal">
+        <div class="eco-newsletter__icon">📬</div>
+        <h2 class="eco-section__title mb-2" id="newsletter-titulo">
+          Mantente al Día con Boyacá
+        </h2>
+        <p class="eco-section__subtitle mb-4">
+          Recibe novedades sobre rutas, festividades locales y nuevas especies documentadas.
+        </p>
+        <form class="eco-newsletter__form" id="newsletter-form" novalidate aria-label="Formulario de suscripción">
+          <input type="email" id="newsletter-email" placeholder="tucorreo@ejemplo.com"
+            aria-label="Tu correo electrónico" required autocomplete="email">
+          <button type="submit" aria-label="Suscribirse al boletín">
+            <i class="bi bi-send-fill me-2"></i>Suscribirse
+          </button>
+        </form>
+        <p class="small mt-3" style="color: var(--eco-color-gris-md);">
+          <i class="bi bi-shield-check-fill me-1" style="color: var(--eco-color-frailejón);"></i>
+          Sin spam. Puede darse de baja en cualquier momento. Ley 1581/2012.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="eco-footer" role="contentinfo">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Columna Brand -->
+        <div class="col-lg-4">
+          <div class="eco-footer__brand">🌿 EcoBoyacá</div>
+          <p class="eco-footer__desc">
+            Plataforma de ecoturismo histórico y sostenible en los municipios
+            libertadores del departamento de Boyacá, Colombia.
+          </p>
+          <div class="eco-footer__social">
+            <a href="#" aria-label="Facebook de EcoBoyacá"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Instagram de EcoBoyacá"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Twitter/X de EcoBoyacá"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="YouTube de EcoBoyacá"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Columna Navegación -->
+        <div class="col-sm-4 col-lg-2">
+          <h4 class="eco-footer__heading">Plataforma</h4>
+          <ul class="eco-footer__links">
+            <li><a href="./index.html"><i class="bi bi-house-fill"></i> Inicio</a></li>
+            <li><a href="./pages/mapa.html"><i class="bi bi-map-fill"></i> Mapa Histórico</a></li>
+            <li><a href="./pages/biodiversidad.html"><i class="bi bi-flower1"></i> Biodiversidad</a></li>
+            <li><a href="#"><i class="bi bi-calendar-check"></i> Itinerarios</a></li>
+            <li><a href="#testimonios"><i class="bi bi-star-fill"></i> Testimonios</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna Destinos -->
+        <div class="col-sm-4 col-lg-2">
+          <h4 class="eco-footer__heading">Destinos</h4>
+          <ul class="eco-footer__links">
+            <li><a href="./pages/mapa.html#tunja"><i class="bi bi-geo-alt"></i> Tunja</a></li>
+            <li><a href="./pages/mapa.html#villaleyva"><i class="bi bi-geo-alt"></i> Villa de Leyva</a></li>
+            <li><a href="./pages/mapa.html#mongui"><i class="bi bi-geo-alt"></i> Monguí</a></li>
+            <li><a href="./pages/mapa.html#paipa"><i class="bi bi-geo-alt"></i> Paipa</a></li>
+            <li><a href="./pages/mapa.html#chiquinquira"><i class="bi bi-geo-alt"></i> Chiquinquirá</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna Contacto -->
+        <div class="col-sm-4 col-lg-4">
+          <h4 class="eco-footer__heading">Contacto</h4>
+          <ul class="eco-footer__links">
+            <li>
+              <a href="mailto:info@ecoboyaca.co">
+                <i class="bi bi-envelope-fill"></i> info@ecoboyaca.co
+              </a>
+            </li>
+            <li>
+              <a href="tel:+577432491">
+                <i class="bi bi-telephone-fill"></i> +57 (7) 432 491
+              </a>
+            </li>
+            <li>
+              <a href="./pages/contacto.html">
+                <i class="bi bi-chat-fill"></i> Formulario de contacto
+              </a>
+            </li>
+          </ul>
+          <div class="mt-3">
+            <span style="color: rgba(255,255,255,0.5); font-size: var(--eco-fs-xs);">
+              Boyacá, Colombia · Ruta Libertadora
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <hr class="eco-footer__divider">
+
+      <div class="eco-footer__bottom">
+        <span>© 2025 EcoTurismo Histórico Libertador · Todos los derechos reservados</span>
+        <div class="d-flex gap-3">
+          <a href="#" style="color: rgba(255,255,255,0.45); font-size: var(--eco-fs-xs);">Privacidad</a>
+          <a href="#" style="color: rgba(255,255,255,0.45); font-size: var(--eco-fs-xs);">Términos</a>
+          <a href="#" style="color: rgba(255,255,255,0.45); font-size: var(--eco-fs-xs);">Habeas Data</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+  <!-- Módulo principal -->
+  <script type="module" src="./js/index.js"></script>
+</body>
+</html>
