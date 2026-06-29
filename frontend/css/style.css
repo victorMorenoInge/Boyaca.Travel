@@ -275,6 +275,14 @@ body {
   margin: 0;
 }
 
+/* Imagen de carrusel */
+.img-carousel-custom {
+  height: 400px; /* Define aquí la altura fija que deseas */
+  object-fit: cover; /* Recorta la imagen proporcionalmente para llenar el espacio */
+  object-position: center; /* Centra el recorte para no perder el elemento principal */
+}
+
+
 /* Text Accent Colors */
 .text-eco-frailejón {
   color: var(--eco-color-accent);
