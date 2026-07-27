@@ -275,11 +275,11 @@ body {
   margin: 0;
 }
 
-/* Imagen de carrusel */
+/* Carrusel Image Custom*/
 .img-carousel-custom {
-  height: 400px; /* Define aquí la altura fija que deseas */
-  object-fit: cover; /* Recorta la imagen proporcionalmente para llenar el espacio */
-  object-position: center; /* Centra el recorte para no perder el elemento principal */
+  height: 400px; 
+  object-fit: cover; 
+  object-position: center; 
 }
 
 
@@ -289,4 +289,95 @@ body {
 }
 .text-eco-bosque {
   color: var(--eco-color-text);
+}
+
+#eco-map{
+    width:100%;
+    height:650px;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.eco-form-card{
+
+    background:#ffffff;
+
+    border-radius:25px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+}
+
+.eco-form-control{
+
+    height:56px;
+
+    border-radius:12px;
+
+    border:1px solid #d9e5d4;
+
+    transition:.3s;
+
+}
+
+.eco-form-control:focus{
+
+    border-color:var(--eco-color-bosque);
+
+    box-shadow:0 0 0 .2rem rgba(57,114,64,.15);
+
+}
+
+textarea.eco-form-control{
+
+    height:auto;
+
+    min-height:180px;
+
+    padding:18px;
+
+}
+
+.input-group-text{
+
+    background:#f3f8f1;
+
+    border-radius:12px 0 0 12px;
+
+    border-color:#d9e5d4;
+
+}
+
+.form-label{
+
+    margin-bottom:.6rem;
+
+    color:var(--eco-color-bosque);
+
+}
+
+hr{
+
+    opacity:.08;
+
+}
+
+/* ======================================
+   NORMALIZACIÓN DE IMÁGENES BIODIVERSIDAD
+   ====================================== */
+
+.eco-species-card__img {
+
+    width: 100%;
+    height: 250px;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    border-radius: var(--eco-radius-lg) var(--eco-radius-lg) 0 0;
+
+    display: block;
+
 }

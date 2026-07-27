@@ -10,7 +10,7 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
   <!-- Leaflet CSS -->
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <!-- Estilos propios -->
   <link rel="stylesheet" href="../css/style.css">
 </head>
@@ -112,7 +112,7 @@
           </div>
           <!-- ESTADO DATA (oculto hasta selección) -->
           <div id="panel-data" class="d-none">
-            <img id="panel-img" src="" alt="" class="eco-map-panel__img">
+            <img id="panel-img" src="" alt="" class="eco-map-panel__img" height="400px" width="600px">
             <div class="eco-map-panel__body">
               <span id="panel-badge" class="eco-map-panel__catbadge"></span>
               <h3 id="panel-nombre" style="font-family: var(--eco-font-heading); font-size: var(--eco-fs-xl); color: var(--eco-color-bosque);"></h3>
@@ -140,7 +140,6 @@
       </div>
     </div>
 
-    <!-- Leyenda del mapa -->
     <div class="mt-4 d-flex gap-4 flex-wrap">
       <span style="font-size: var(--eco-fs-sm); color: var(--eco-color-gris-md);">
         <strong style="color: var(--eco-color-bosque);">Leyenda:</strong>
@@ -158,6 +157,45 @@
         Gastronómico
       </span>
     </div>
+
+    <!-- ============ SECCIÓN ITINERARIO ============ -->
+    <section id="itinerario-section" class="mt-5" aria-label="Mi Itinerario">
+      <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+        <h2 style="font-family: var(--eco-font-heading); color: var(--eco-color-bosque); font-size: var(--eco-fs-xl); margin: 0;">
+          <i class="bi bi-journal-richtext me-2" style="color: var(--eco-color-frailejón);"></i>Mi Itinerario
+        </h2>
+        <div class="d-flex gap-2">
+          <span id="itinerario-count-badge"
+            style="background: var(--eco-color-bosque); color: white; border-radius: 50px; padding: 0.25rem 0.85rem; font-size: var(--eco-fs-sm); font-weight: 600;">
+            <span id="itinerario-count">0</span> sitios
+          </span>
+          <button id="btn-limpiar-itinerario" class="btn btn-sm btn-outline-secondary" onclick="limpiarItinerario()" style="display:none;">
+            <i class="bi bi-trash me-1"></i>Limpiar todo
+          </button>
+        </div>
+      </div>
+
+      <!-- Estado vacío -->
+      <div id="itinerario-empty" class="eco-state-empty" style="padding: 2rem; border: 2px dashed var(--eco-color-páramo); border-radius: var(--eco-radius-lg);">
+        <div class="eco-state-empty__icon">🗺️</div>
+        <p class="fw-bold" style="color: var(--eco-color-bosque);">Tu itinerario está vacío</p>
+        <p class="small">Selecciona un sitio en el mapa y haz clic en <strong>"Agregar al Itinerario"</strong> para comenzar a planear tu aventura.</p>
+      </div>
+
+      <!-- Lista de paradas -->
+      <div id="itinerario-lista" class="d-none">
+        <div id="itinerario-cards" class="row g-3"></div>
+
+        <!-- Resumen -->
+        <div class="mt-4 p-3" style="background: rgba(61,136,71,0.08); border-left: 4px solid var(--eco-color-bosque); border-radius: 0 var(--eco-radius-md) var(--eco-radius-md) 0;">
+          <p class="small mb-1" style="color: var(--eco-color-bosque); font-weight: 600;">
+            <i class="bi bi-lightbulb-fill me-1" style="color: #ffc107;"></i>Consejo de viaje
+          </p>
+          <p id="itinerario-consejo" class="small mb-0" style="color: var(--eco-color-gris-os); line-height: 1.6;"></p>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <!-- ===================== FOOTER ===================== -->
@@ -173,10 +211,10 @@
   </footer>
 
   <!-- Leaflet JS -->
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV/XN/WLcE=" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" ></script>
   <!-- Bootstrap JS -->
-  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" ></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" ></script>
   <!-- Módulo de mapa -->
   <script type="module" src="../js/modules/map-service.js"></script>
   <script>
